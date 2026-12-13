@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 부가세 계산기 — https://woodzdandelion-hub.github.io/vat-calculator/
+Sitemap: https://woodzdandelion-hub.github.io/vat-calculator/sitemap.xml
